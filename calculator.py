@@ -11,3 +11,4 @@ def divide(a, b):
     if b == 0:
         return "Error! Division by zero."
     return a / b
+# Final Automation Test for Lab 2
